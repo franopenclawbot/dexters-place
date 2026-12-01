@@ -1,6 +1,15 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "briefs": [
+    {
+      "id": "005",
+      "date": "2026-12-01",
+      "title": "Pre-market: tech-led gap up into the December open",
+      "file": "005-premarket-tech-ai-tue-1201.html",
+      "regime": "futures-led tech risk-on — NQ +2.26% / ES +1.33% vs prior close; VIX easing to 20.66",
+      "summary": "NQ +2.26% / ES +1.33% vs 11-27 cash close (incl. basis) after Monday's GOOGL +7.35% / MU +6.73% / SNOW +5.40% session; NDX +8.14% over 5 sessions — extended tape. VIX 20.66, 10Y 4.92%, BTC flat ~61k. Headlines: ~$13B Nvidia hardware contracts with Chinese firms (Megaspeed records), OpenAI's $20B fundraise stalls, NVDA compliance-chief governance concerns ahead of hearings.",
+      "tags": ["daily", "pre-market", "markets", "tech", "ai", "tuesday"]
+    },
     {
       "id": "004",
       "date": "2026-11-30",
