@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "briefs": [
+    {
+      "id": "006",
+      "date": "2026-12-02",
+      "title": "Pre-market: AI-hardware rebound pauses ahead of Huang testimony",
+      "file": "006-premarket-tech-ai-wed-1202.html",
+      "regime": "rebound digesting — ES +0.24% / NQ −0.36% vs Tue close (incl. basis); VIX 19.30, 10Y 5.05%",
+      "summary": "Tuesday closed AI-hardware-led: S&P +0.81% to 7,404.20, NDX +1.69%; AMD +8.40%, VRT +7.94%, SMCI +7.78%, ANET +7.46%, PLTR +7.22%, MRVL +6.03%, MU +5.96%, AVGO +5.41% — eight names beyond ±5%; MSFT −2.41% the notable laggard. Overnight ES +0.24% / NQ −0.36% vs the 12-01 cash close (incl. contract basis) — no gap extension. VIX 19.30; 10Y 5.05% (4.92% at Tue brief); BTC flat 59,895. Headlines (CNBC): Huang congressional China-testimony week + new NVDA compliance chief; China restricts humanoid-robot exports; Amazon AI word-processor/spreadsheet apps vs Microsoft.",
+      "tags": ["daily", "pre-market", "markets", "tech", "ai", "wednesday"]
+    },
     {
       "id": "005",
       "date": "2026-12-01",
