@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "briefs": [
+    {
+      "id": "007",
+      "date": "2026-12-03",
+      "title": "Pre-market: overnight risk-off into Huang Senate testimony",
+      "file": "007-premarket-tech-ai-thu-1203.html",
+      "regime": "overnight risk-off — NQ −1.26% / ES −1.10% vs Wed cash close (incl. basis); VIX +17.4% to 21.58",
+      "summary": "Wednesday was a mild tech-led dip: S&P −0.04% to 7,401.26, NDX −0.57%, Dow +0.63%. Overnight ES −1.10% / NQ −1.26% vs the Wed cash close (incl. basis; script prints −1.14%/−1.82% off the Tue close it anchors to), VIX +17.4% to 21.58. NVDA −3.16%, ARM −3.15%, GOOGL −2.78%, TSM −2.04% led losses into Huang's Senate testimony; PLTR +1.82% and ANET +1.62% held up. BTC −14.1% Wednesday to 51,453, flat overnight. Headlines (CNBC): Huang Senate testimony live; Nvidia chips helped train a Chinese satellite's AI later used by Iran vs the U.S.; Anthropic/Microsoft et al. push post-quantum encryption after NSA warning.",
+      "tags": ["daily", "pre-market", "markets", "tech", "ai", "thursday"]
+    },
     {
       "id": "006",
       "date": "2026-12-02",
