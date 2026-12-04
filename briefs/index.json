@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "briefs": [
+    {
+      "id": "008",
+      "date": "2026-12-04",
+      "title": "Pre-market: WSJ OpenAI revenue report pressures chips ahead of payrolls",
+      "file": "008-premarket-tech-ai-fri-1204.html",
+      "regime": "overnight tech risk-off — ES −0.35% / NQ −1.38% vs Thu cash close (incl. basis); VIX +7.85% to 19.91",
+      "summary": "Thursday closed flat with a leadership split: S&P +0.06% to 7,405.98, NDX +0.89% to 27,610.99 (5-sess +6.00%), Dow −0.20%. Overnight ES −0.35% / NQ −1.38% vs the 12-03 cash close (incl. basis; script prints −0.29%/−0.50% vs its 12-02 anchor), VIX +7.85% to 19.91, 10Y 5.08%. Thursday's tape: AMD +7.14%, MU +5.78%, MRVL +4.89%, ARM +3.34% vs SNOW −5.07%, META −2.91%, MSFT −1.98%. Overnight headlines (WSJ via CNBC/Reuters): OpenAI Q4 revenue weakness (stall near $50B) sends neoclouds/chip stocks lower premarket; AI/cyber fears dent sentiment ahead of today's payrolls; BTC flirting with $50K after 'largest capitulation'; Huang hearing follow-on; Micron's $35.16B buyback effective Dec 9.",
+      "tags": ["daily", "pre-market", "markets", "tech", "ai", "friday"]
+    },
     {
       "id": "007",
       "date": "2026-12-03",
