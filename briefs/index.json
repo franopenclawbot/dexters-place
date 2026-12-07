@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-07",
   "briefs": [
+    {
+      "id": "009",
+      "date": "2026-12-07",
+      "title": "Pre-market: digestion Monday — semi washout followed by DOJ probe news over the weekend",
+      "file": "009-premarket-tech-ai-mon-1207.html",
+      "regime": "risk-off digestion — ES −0.25% / NQ −0.90% vs Fri cash close (incl. basis); VIX +5.08% to 22.77",
+      "summary": "Friday was an AI-hardware washout: S&P −1.47% to 7,297.07, Nasdaq comp −2.37% to 24,186.78, NDX −2.59% to 26,895.39 — eight names beyond −5% (ARM −10.15%, ORCL −9.44%, AMD −8.01%, AVGO −7.82%, NVDA −7.81%, VRT −6.81%, MRVL −5.91%, SMCI −5.40%); SNOW +3.38% the lone green. The overnight Sunday session digests rather than extends: ES −0.25% / NQ −0.90% vs the 12-04 cash close (incl. basis; script prints −1.72%/−3.47% off its 12-03 anchor), VIX +5.08% to 22.77, 10Y 5.02%, DXY 104.68, BTC 46.8K flat after breaking $50K Friday. Weekend headlines (CNBC): DOJ probe of Alice Huang (Nvidia, per CBS) with AG Blanche citing no evidence of crime but probe continuing; Monday-morning CNBC — Nvidia falls, bitcoin bounces after nearing a three-year low; Blue Origin's first outside round at ~$140B; exchanges begin 23/5 trading.",
+      "tags": ["daily", "pre-market", "markets", "tech", "ai", "monday"]
+    },
     {
       "id": "008",
       "date": "2026-12-04",
