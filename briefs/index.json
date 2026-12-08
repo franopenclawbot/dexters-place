@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "briefs": [
+    {
+      "id": "010",
+      "date": "2026-12-08",
+      "title": "Pre-market: relief bounce off Monday's Nvidia-fueled washout",
+      "file": "010-premarket-tech-ai-tue-1208.html",
+      "regime": "relief bounce — ES +0.57% / NQ +0.89% vs Mon cash close (incl. basis; script prints −0.46%/−0.77% off its 12-04 anchor); VIX −4.56% to 22.20",
+      "summary": "Monday: S&P −1.02% to 7,222.54, Nasdaq comp −1.49% to 23,826.04, NDX −1.64% to 26,454.18, Dow −0.67% to 50,420.61 — five names beyond −5% (TSLA −10.36% → 368.12, VRT −8.76%, MU −6.73%, SMCI −5.91%, NVDA −5.72%) while META +3.98% and MSFT +1.90% held the other side; 5-session damage NVDA −14.21% / ORCL −14.16% / TSLA −11.02%. Overnight is a relief bounce, not extension: ES 7,263.50 +0.57% / NQ 26,689.00 +0.89% vs the 12-07 cash close (incl. basis), VIX −4.56% to 22.20, 10Y 5.00% (level only), DXY 104.89, BTC 47,587.57 flat. Headlines (12-08, news-search verified): AP — Asia's tech-heavy markets recover, Europe steadies, AI worries linger; Barron's — S&P/Dow/Nasdaq pointing higher after Monday's Nvidia-fueled selloff; Reuters — bounce as tech rout eases ahead of key central-bank rate decisions, bargain-hunting seen fragile; European chips up at the open.",
+      "tags": ["daily", "pre-market", "markets", "tech", "ai", "tuesday"]
+    },
     {
       "id": "009",
       "date": "2026-12-07",
