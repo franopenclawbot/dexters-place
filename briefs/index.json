@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "briefs": [
+    {
+      "id": "012",
+      "date": "2026-12-10",
+      "title": "Pre-market: Broadcom's blowout lands on a soft tape; CPI on deck",
+      "file": "012-premarket-tech-ai-thu-1210.html",
+      "regime": "futures soft into CPI — ES −0.45% / NQ −0.11% vs 12-08 cash anchor (incl. basis); both sit below Wed cash closes (ES ~34 pts, NQ ~190 pts); VIX +2.65% to 21.28",
+      "summary": "Wednesday rotated hard into AI hardware while indices stayed flat: S&P +0.01% to 7,258.07, comp +0.16% to 24,063.38, NDX +0.60% to 26,852.44, Dow −0.01% — beyond +5%: MU +11.11% to 739.08, SMCI +6.85% to 23.87, ARM +5.03% to 161.14; MRVL +4.83%, AMD +4.51%, VRT +3.46%, NVDA +2.28%, ORCL +2.23% also green while software lagged (MSFT −3.98%, SNOW −2.02%, META −1.43%) and TSLA fell −4.30% (five sessions −17.80%; NVDA −12.46%). Overnight catalyst (CNBC-verified): Broadcom FQ4 beat — rev $35.44B vs $34.88B est, adj EPS $3.91 vs $3.81, FQ1 guide +100% to $38.7B vs $37.2B est, AI chip sales +245% to $22.3B, $20B buyback authorized; stock ~+4% after hours (AVGO closed +1.39% before the print). TSMC November sales jumped on AI demand. Nvidia's delayed 10-Q discloses SEC/DOJ/Commerce inquiries into Megaspeed and others; Huang forfeited up to $189M, takes $1 salary. Ex-SMCI director sues over firing after flagging a China chip deal. Futures: ES 7,224.25 / NQ 26,662.50 below Wed cash closes; VIX 21.28, 10Y 4.94% (level), DXY 104.85, BTC 48,199 flat. November CPI releases Thursday.",
+      "tags": ["daily", "pre-market", "markets", "tech", "ai", "thursday"]
+    },
     {
       "id": "011",
       "date": "2026-12-09",
