@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "briefs": [
+    {
+      "id": "013",
+      "date": "2026-12-11",
+      "title": "Pre-market: futures stabilize after Thursday's CPI-day rout",
+      "file": "013-premarket-tech-ai-fri-1211.html",
+      "regime": "risk-off but stabilizing — Thursday was the sharpest leg (S&P −2.91%, NDX −3.25%); overnight ES 7,053.75 / NQ 26,063.00 sit just above Thu cash closes (+0.10%/+0.32%); script prints −2.82%/−2.94% vs its 12-09 anchor (incl. basis); VIX −1.60% to 25.81",
+      "summary": "Thursday's AI-hardware washout shrugged off a cool November CPI: S&P −2.91% to 7,046.57, Nasdaq comp −3.03% to 23,334.34, NDX −3.25% to 25,980.12, Dow −3.13% to 49,148.59 — seven names beyond −5% (VRT −7.87%, AMD −6.94%, SMCI −6.28%, MRVL −5.66%, ARM −5.60%, NVDA −5.46%, TSM −5.03%), AVGO +1.99% the lone gainer; 5-session damage TSLA −18.10%, VRT −17.07%, AMD −16.92%, NVDA −16.60%. CPI (investingLive, 24/7 Wall St., NewsCord): headline −0.1% m/m, +3.7% YoY, core +0.2% in line — the rout extended anyway. Overnight headlines (verified): Yahoo Finance — 'Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street'; Stocktwits (Thu eve) — Nasdaq/Dow/S&P futures fell despite cooler inflation, then recovered to ~Thu cash closes by 07:50 ET. Levels: VIX 25.81, 10Y 4.93, DXY 105.16, BTC 46,661 flat, crude 77.78, gold 3,745 (10Y/crude/gold level-only per script).",
+      "tags": ["daily", "pre-market", "markets", "tech", "ai", "friday"]
+    },
     {
       "id": "012",
       "date": "2026-12-10",
