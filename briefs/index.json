@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-14",
   "briefs": [
+    {
+      "id": "014",
+      "date": "2026-12-14",
+      "title": "Pre-market: AI-hardware bounce holds; futures lean higher on the ES side",
+      "file": "014-premarket-tech-ai-mon-1214.html",
+      "regime": "rebound digestion — Friday bounced AI-hardware-led (AVGO +8.72%, MU +6.62%, META +5.85%) while indices stayed modest (+0.28% to +1.28%) with 5-session damage intact; overnight ES 7,149.50 +1.18% vs Fri cash close, NQ 26,361.50 +0.18% roughly flat (script prints +1.46%/+1.47% vs its 12-10 anchor, incl. basis); VIX +1.63% to 23.63",
+      "summary": "Friday closed a second straight AI-hardware-led rebound day: S&P 7,066.17 +0.28%, Nasdaq comp 23,587.96 +1.09%, NDX 26,312.85 +1.28%, Dow 48,993.88 −0.31% — 5-session damage still heavy (Dow −3.48%, S&P −3.16%, NDX −2.17%). Beyond ±5%: AVGO +8.72% → 350.80, MU +6.62% → 756.75, META +5.85% → 687.34 up; SNOW −5.15% → 265.00 down; next largest SMCI −3.53% → 21.58, ARM +3.18% → 156.95, AMD +3.15% → 420.28. Five-session split: AVGO +10.60% / META +9.85% / MU +4.08% vs TSLA −14.97% / SMCI −12.03% / VRT −10.05% / SNOW −9.61% / NVDA −8.13%. Overnight headlines (2-search verified): one time-valid item — Seeking Alpha via MSN (Sun 22:18 ET): futures pointed higher Monday to rebuild ground after a red week amid inflation worries and AI-spending concerns; other retrieved items datelined 14 Sep / 10 Dec excluded as stale. Levels: VIX 23.63 (+1.63%), 10Y 4.88% (level), DXY 105.75 (+0.23%), BTC 46,801 flat vs 12-13, crude 77.72, gold 3,736.20 (levels only per script).",
+      "tags": ["daily", "pre-market", "markets", "tech", "ai", "monday"]
+    },
     {
       "id": "013",
       "date": "2026-12-11",
