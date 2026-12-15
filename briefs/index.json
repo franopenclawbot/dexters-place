@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "briefs": [
+    {
+      "id": "015",
+      "date": "2026-12-15",
+      "title": "Pre-market: broad rebound gap — futures bid well above Monday's washout close",
+      "file": "015-premarket-tech-ai-tue-1215.html",
+      "regime": "rebound gap — after Monday's broad red session (S&P −1.15%, comp −1.18%, NDX −1.37%, Dow −1.01%; 5-sess S&P −3.29%), the 07:45–08:00 ET ticks imply ES +1.79% / NQ +2.23% vs Monday's cash closes (script prints +0.62%/+0.83% vs its 12-11 anchor, incl. basis) — both clear the ±1.5% regime bar; VIX −4.79% to 23.43",
+      "summary": "Monday's washout left only 4 of 19 green: SNOW +4.94% → 278.10, TSLA +3.84% → 362.57, ORCL +1.46% → 98.60, AMZN +0.35% → 253.28; largest red META −4.10% → 659.14, ARM −3.22% → 151.90, NVDA −3.07% → 123.62, AMD −2.80% → 408.50 (none beyond ±5%). 5-session split: AVGO +12.22%, MU +9.07% vs SMCI −8.15%, GOOGL −7.35%, MSFT −6.62%, NVDA −5.54%. Overnight headlines (Reuters/CNBC, datelined Tue): Nvidia halts China shipments of several AI chips that meet US export rules (exclusive); Tesla's assisted-driving system wins EU-wide approval (CNBC: shares rise); French watchdog fines Meta €275M over online-ad dominance. Levels: VIX 23.43 (−4.79%), 10Y 4.86% (level), DXY 106.02 (+0.09%), BTC 45,807.52 flat, crude 77.32, gold 3,731.10 (levels only).",
+      "tags": ["daily", "pre-market", "markets", "tech", "ai", "tuesday"]
+    },
     {
       "id": "014",
       "date": "2026-12-14",
