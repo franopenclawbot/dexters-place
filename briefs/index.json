@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "briefs": [
+    {
+      "id": "016",
+      "date": "2026-12-16",
+      "title": "Pre-market: broad gap-bid — NQ +2.5% over Tuesday's close; memory complex pre-bid on Micron",
+      "file": "016-premarket-tech-ai-wed-1216.html",
+      "regime": "gap-bid extension attempt — after Tuesday's broad red close (S&P −1.30%, comp −0.87%, NDX −0.86%, Dow −1.62%; 5-sess S&P −5.01%), the 07:45–08:00 ET ticks imply ES +1.65% / NQ +2.49% vs Tuesday's cash closes (script prints +0.32%/+1.61% vs its 12-14 anchor, incl. basis) — both clear the ±1.5% regime bar; VIX 24.29 (−1.30% vs 12-14 close)",
+      "summary": "Tuesday split 10 of 19 green, led by ORCL +9.86% → 108.32 (top S&P mover per CNBC; DDOG +6.27%/OKTA +5.20% close behind — no verified catalyst, flagged not guessed); NVDA −3.56% → 119.22 largest red. 5-session split: AVGO +12.15% / MU +11.74% / ORCL +11.46% vs MSFT −11.45% / NVDA −8.19% / GOOGL −7.72%. Overnight headlines (2-lookup verified): MU/SKHY/SNDK rise overnight ahead of Micron's Thursday report on Altman's 'lots of cheap RAM' (Stocktwits via Yahoo, ~06:00 ET); JPMorgan sees MSFT AI-fear drawdown overdone, 2027 bull case (BeInCrypto via Yahoo, ~23:00 ET); CNBC — yields steady into today's retail sales as sell-off drives bond demand. Levels: VIX 24.29 (−1.30%), 10Y 4.84% (level only), DXY 106.29 (+0.35%), BTC 44,024.04 flat vs 12-15.",
+      "tags": ["daily", "pre-market", "markets", "tech", "ai", "wednesday"]
+    },
     {
       "id": "015",
       "date": "2026-12-15",
