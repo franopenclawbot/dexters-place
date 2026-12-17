@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "briefs": [
+    {
+      "id": "017",
+      "date": "2026-12-17",
+      "title": "Pre-market: third gap-up — NQ-led chip/Washington bid; eight chip names beyond ±5% Wednesday",
+      "file": "017-premarket-tech-ai-thu-1217.html",
+      "regime": "third straight gap-bid attempt — Wednesday closed broad green (S&P +1.17%, comp +1.48%, NDX +2.04%, Dow +0.43%; 5-sess S&P −3.91%), and overnight ticks imply ES +2.14% / NQ +2.93% vs Wednesday's cash closes (script prints +3.33%/+5.03% vs its 12-15 anchor, incl. basis) — both clear the ±1.5% regime bar; VIX 21.92 (−7.78% vs 12-16 close)",
+      "summary": "Wednesday: 14 of 19 green, eight names beyond +5% — AMD +9.30% → 454.45, SMCI +9.25% → 23.04, ARM +9.17% → 170.79, MU +7.87% → 801.79, VRT +7.67% → 181.13, ANET +7.16% → 204.11, MRVL +6.70% → 159.15, TSM +5.04% → 333.40; red TSLA −0.72%, SNOW −0.39%, AAPL −0.34%, AMZN −0.23%, MSFT flat. 5-session: AVGO +14.01% / ORCL +13.16% / MU +8.48% vs MSFT −7.77% / NVDA −7.18%. Overnight headlines (2-lookup verified, Thu): CNBC — chip stocks rally ahead of Lutnick's Nvidia grilling; Reuters — Senate panel to seek Nvidia board testimony, senators press Commerce on chip smuggling; Reuters — Bessent: H200 the top chip the US sells to China but the limit will rise; Accenture beats on consulting demand. Levels: VIX 21.92 (−7.78%), 10Y 4.89 (level only), DXY 106.19 (−0.40%), BTC 45,550.31 flat.",
+      "tags": ["daily", "pre-market", "markets", "tech", "ai", "thursday"]
+    },
     {
       "id": "016",
       "date": "2026-12-16",
