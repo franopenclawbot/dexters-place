@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "briefs": [
+    {
+      "id": "018",
+      "date": "2026-12-18",
+      "title": "Pre-market: futures hold above Thursday's historic chip close; Micron fade tests the extension",
+      "file": "018-premarket-tech-ai-fri-1218.html",
+      "regime": "post-thrust consolidation — Thursday was a historic chip-led session (S&P +3.19% to 7,196.60, comp +4.14%, NDX +4.39% to 27,406.29, Dow +2.21%; 19 of 19 green, 13 beyond +5%), and the 07:50 ET ticks sit just above Thursday's cash closes (ES +0.72% / NQ +0.52% implied; script prints +3.94%/+4.94% vs its 12-16 anchor incl. basis) — below the ±1.5% regime bar; chip bid paused overnight on the Micron fade (Reuters); VIX 20.71 (+1.62%)",
+      "summary": "Thursday: 19 of 19 green, thirteen beyond +5% — ARM +12.77% → 192.60, NVDA +11.75% → 137.77, AMD +11.60% → 507.18, MRVL +11.02% → 176.69, SMCI +10.42% → 25.44, AVGO +7.87% → 389.05; next tier ANET +7.62%, MU +7.24%, TSM +7.10%, ORCL +6.75%. 5-session: ARM +26.61% / AMD +24.48% / ORCL +24.03% vs AAPL −3.72%; NVDA swung from a −7.18% 5-sess laggard to +11.75% on Lutnick China-relief plus a cloud/chip-rental report. Overnight headlines (2-lookup verified, one RSS errored): NBC/AP (Thu) — tech gained ~$1.5T as Commerce Sec. Lutnick called it 'unlikely' Nvidia chips went directly to China, S&P +3.2%, Dow +1,000+ pts; Reuters (Fri 06:16 ET) — futures dip as chip rally pauses, Micron and Nike slide after results; CNBC/Bloomberg — Micron fell despite record earnings, 'Micron earnings test tech-fueled stock market rally'. Levels: VIX 20.71 (+1.62%), 10Y 4.97 (level only), DXY 106.14 (+0.08%), BTC 44,266.69 flat.",
+      "tags": ["daily", "pre-market", "markets", "tech", "ai", "friday"]
+    },
     {
       "id": "017",
       "date": "2026-12-17",
