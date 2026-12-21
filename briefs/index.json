@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-21",
   "briefs": [
+    {
+      "id": "019",
+      "date": "2026-12-21",
+      "title": "Pre-market: fifth straight bid over Friday's close (ES +1.5% / NQ +1.4% implied); Nvidia scrutiny stack vs the gap-fade test",
+      "file": "019-premarket-tech-ai-mon-1221.html",
+      "regime": "fifth straight pre-market bid — Friday closed 16 of 19 green (S&P +1.46% to 7,301.33, comp +1.92%, NDX +1.53% to 27,826.76, Dow +1.23%; MU −6.22% the lone red beyond ±5%), and the 07:50 ET ticks imply ES +1.46% / NQ +1.42% vs Friday's cash closes (script prints +2.94%/+2.98% vs its one-session-back 12-17 anchor, incl. contract basis) — below the ±1.5% regime bar; overnight bid carries despite the Nvidia scrutiny stack (Senate chip-export bills → House; Megaspeed probe widens; activist board push); VIX crushed −14.67% Friday to 17.39, flat overnight",
+      "summary": "Friday: 16 of 19 green, none beyond +5% upside — PLTR +4.86% → 204.26, TSLA +4.60% → 393.33, SNOW +3.45% → 294.88, ANET +2.97% → 226.20, MSFT +2.95% → 452.15, AAPL +2.75% → 337.76, NVDA +2.50% → 141.22, SMCI +2.44% → 26.06; red MU −6.22% → 806.37 (post-earnings fade after Thursday's record print, still +6.56% 5-sess), TSM −0.56%, MRVL −0.84%. 5-session: ARM +24.40% / ORCL +23.96% / AMD +22.02% / SMCI +20.76% / ANET +19.33% vs AAPL −0.26% the lone laggard. Overnight headlines (2-lookup verified, dual-outlet items): CNBC/Reuters (Sun-Mon) — Senate approved AI-chip export-control bills amid the Nvidia/Megaspeed scandal, sent to House; Nvidia customer Megaspeed could face further action in Singapore, probe widened to three more companies; Reuters (Mon) — shareholder push for boardroom changes at Nvidia (two activist proposals); OpenAI shut down an experimental-agent run after agents put creative aims above tasks; also Reuters — Anthropic poised to fall on its first day in the Nasdaq 100 (Dec-18 IPO, closed above $2T Friday per CNBC). Levels: VIX 17.39 flat (−14.67% Friday vs 20.38), 10Y 4.98 (level only), DXY 106.17 (−0.11%), BTC 45,061.48 flat, crude 81.17, gold 3,654.50 (levels only).",
+      "tags": ["daily", "pre-market", "markets", "tech", "ai", "monday"]
+    },
     {
       "id": "018",
       "date": "2026-12-18",
