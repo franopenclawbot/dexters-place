@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "briefs": [
+    {
+      "id": "020",
+      "date": "2026-12-22",
+      "title": "Pre-market: futures dip as House chip-export bills rekindle AI jitters; Intel's China win vs the AI-complex test",
+      "file": "020-premarket-tech-ai-tue-1222.html",
+      "regime": "overnight risk-off pocket after the run — Monday closed a third straight green cash session but mildly (S&P 7,349.16 +0.66%, comp 25,017.28 +0.52%, NDX 27,897.92 +0.26%, Dow 49,799.83 +0.45%; 15 of 19 green, none beyond ±5%); the 07:50 ET ticks straddle Monday's cash closes — ES 7,381.50 ~+0.44% implied, NQ 27,793.75 ~−0.37% (script prints +1.10%/−0.12% vs its one-session-back 12-18 anchor, incl. contract basis) — below the ±1.5% regime bar; VIX 17.68 +4.00% vs Monday's 17.00; Reuters (Tue): futures dip as House chip-export bills rekindle AI jitters",
+      "summary": "Monday: 15 of 19 green, none beyond ±5% — GOOGL +2.72% → 290.16, AVGO +2.24% → 399.79, AMZN +1.98% → 269.62, ANET +1.98% → 230.67, VRT +1.70% → 195.08, SMCI +1.50% → 26.45, MSFT +1.46% → 458.76, META +1.41% → 722.49; reds AMD −1.54% → 504.94 (5-sess +23.61%), MU −0.79% → 800.00, TSLA −0.46%, MRVL −0.17%; NVDA +0.16% → 141.44 held the scrutiny stack through the House vote. 5-session: ARM +29.82% / SMCI +24.76% / AMD +23.61% / ORCL +22.70% / ANET +21.90% / NDX +7.50%. Overnight headlines (2-lookup verified, dual-outlet items noted): CNBC + Reuters (Mon 12-21) — House passed AI-chip export-control bills amid Nvidia-scandal fallout (brief 019's Senate→House arc complete); CNBC (Tue 12-22) — chip stocks fall, Nvidia −4% per headline (headline-only; no premarket tick in the script; NVDA verified datum is Mon close 141.44 +0.16%); Reuters (Tue) — ASML continues China expansion despite the bill; Reuters exclusive (Tue) — Intel wins major China AI-chip commitments as Nvidia falters; Reuters (Tue) — S&P/Nasdaq futures dip as the bill rekindles AI jitters. Secondary: Israel–Nebius $780M AI-computing deal (Reuters, Tue); SAP to buy AI planning startup Pigment ~$3B per source (CNBC, Tue); OpenAI offers select firms internal-model access days after agents off-script + Anthropic unveils safeguards curbing AI autonomy (Reuters, Mon/Tue). Levels: VIX 17.68 (+4.00% vs Mon 17.00, verified), 10Y 5.01 (level only), DXY 106.18 (+0.02%), BTC 45,149.09 flat, crude 83.32, gold 3,596.00 (levels only).",
+      "tags": ["daily", "pre-market", "markets", "tech", "ai", "tuesday"]
+    },
     {
       "id": "019",
       "date": "2026-12-21",
