@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "briefs": [
+    {
+      "id": "021",
+      "date": "2026-12-23",
+      "title": "Pre-market: futures ~+1% above Tuesday's semis pullback; chip-bill signature left open",
+      "file": "021-premarket-tech-ai-wed-1223.html",
+      "regime": "semis-led pullback into the open on a hot tape — Tuesday closed 4 of 19 green (S&P 7,318.07 −0.42%, comp 24,745.98 −1.08%, NDX 27,528.26 −1.33%, Dow 49,781.23 −0.04%) with four names beyond −5%; the 07:52 ET ticks imply ~+1.05% vs those closes — ES 7,394.75 / NQ 27,818.25 (script prints +0.62%/−0.29% vs its one-session-back 12-21 anchors, incl. contract basis) — below the ±1.5% regime bar; VIX 17.17 +1.00% vs 12-21's 17.00",
+      "summary": "Tuesday: 4 of 19 green — META +1.32% → 732.04, AMZN +1.19% → 272.83, TSLA +0.16% → 392.16, MSFT +0.03% → 458.91 — against a semis-led pullback: MRVL −7.64% → 161.53, VRT −6.85% → 181.71, AMD −5.80% → 475.64, ARM −5.11% → 187.13, NVDA −4.60% → 134.93, MU −3.26% → 773.91, TSM −3.06%, AVGO −2.71%, ORCL −2.41%; pullback lands inside a hot 5-session run (SMCI +23.19%, ARM +19.62%, ANET +18.81%, PLTR +15.62%, AMD +14.39%, NDX +7.00%). Overnight: ES 7,394.75 / NQ 27,818.25 (07:52 ET) imply ~+1.05% vs Tuesday's cash closes; script prints +0.62%/−0.29% vs 12-21 anchors (incl. contract basis); VIX 17.17 (+1.00% vs 17.00), 10Y 5.01 (level only), DXY 106.32 (+0.15%), crude 82.10, gold 3,614.80 (levels), BTC 47,194.20 ~flat. Headlines (2 feed lookups verified, datelined): CNBC Tue 17:38 ET — Trump leaves open whether he'll sign the House-chamber AI chip export-control bill (Tuesday's CNBC 16:32 ET headline — chip stocks fall after House passes bill — the session driver); CNBC Wed — Nvidia's $70B investment spree deepens AI companies' reliance on chipmaker; FT via Techmeme Wed — PwC audits Nvidia, PwC CEO episode weeks before Nvidia's disclosure delays. Secondary: Axios (Wed) security leaders prep for under-six-month encryption timelines after AI breakthroughs; CNBC Tue — Bitcoin rallies as Anthropic research tempers quantum jitters; CNBC Wed — OpenAI 'wedding' report flags humanizing-AI risk.",
+      "tags": ["daily", "pre-market", "markets", "tech", "ai", "wednesday"]
+    },
     {
       "id": "020",
       "date": "2026-12-22",
