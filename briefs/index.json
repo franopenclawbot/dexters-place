@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "briefs": [
+    {
+      "id": "022",
+      "date": "2026-12-24",
+      "title": "Pre-market: ~+1.1% implied gap over Wednesday's chip-led rebound; thin holiday-eve tape",
+      "file": "022-premarket-tech-ai-thu-1224.html",
+      "regime": "chip-led rebound reopened the run — Wednesday closed 14 of 19 green (S&P 7,378.44 +0.82%, comp 25,028.96 +1.14%, NDX 27,865.04 +1.22%, Dow 50,106.46 +0.65%) with SMCI beyond +5%; the 07:50 ET ticks imply ~+1.08% / ~+1.18% vs those closes — ES 7,458.00 / NQ 28,193.50 (script prints +1.91%/+2.42% vs its one-session-back 12-22 anchors, incl. contract basis) — below the ±1.5% regime bar on the implied read; VIX 15.60 (-0.51% vs 12-23's 15.68)",
+      "summary": "Wednesday: 14 of 19 green — chips led: SMCI +5.47% → 27.40, NVDA +4.36% → 140.81, VRT +2.89% → 186.97, AVGO +2.75% → 399.65, AMD +2.52% → 487.62, ANET +2.44% → 231.83, MRVL +1.89%, PLTR +1.01%; platforms mild (TSLA +0.47% → 394.02, TSM +0.80% → 349.85, MSFT +0.28%, AAPL +0.26%, ARM +0.25%, AMZN +0.15%); reds SNOW -0.56% → 292.95, MU -0.37% → 771.03, META -0.25%, ORCL -0.20%, GOOGL -0.17%. 5-session: NDX +6.14% / S&P +5.80% / comp +6.74% / Dow +4.57%; SMCI +18.92%, NVDA +14.22%, PLTR +13.59%, ANET +13.58%; MU the lone decliner (-3.84%). Overnight: ES 7,458.00 / NQ 28,193.50 (07:50 ET) imply ~+1.08%/~+1.18% vs Wednesday's cash closes; script prints +1.91%/+2.42% vs 12-22 anchors (incl. basis); VIX 15.60 (-0.51% vs 15.68), 10Y 5.03 (level only), DXY 106.23 (-0.13%), crude 80.72, gold 3,652.60 (levels), BTC 48,449.89 ~flat. Headlines: none verified overnight (2 feed lookups — CNBC business RSS newest item Tue 12-22 21:19 GMT; Yahoo RSS errored). Carried, not fresh (CNBC Tue 17:38 ET via brief 021): AI chip export-control bill still awaiting signature. Verified re-run 08:03 ET agrees on every daily close.",
+      "tags": ["daily", "pre-market", "markets", "tech", "ai", "thursday"]
+    },
     {
       "id": "021",
       "date": "2026-12-23",
