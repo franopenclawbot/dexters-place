@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "briefs": [
+    {
+      "id": "023",
+      "date": "2026-12-25",
+      "title": "Pre-market (holiday): US closed for Christmas; ~+0.9% carry from Thursday's platform-led early close; chip-bill signature firmed",
+      "file": "023-premarket-tech-ai-fri-1225.html",
+      "regime": "US markets closed for Christmas — Thursday 12-24 was the holiday-eve early close (cash 13:00 ET): a split session, 11 of 19 green, none beyond ±5% — platforms/software bid (ORCL +1.88%, SNOW +1.88%, MSFT +1.40%, ANET +1.17%, GOOGL +1.21%) vs chips/memory lag (MRVL −2.41%, ARM −1.50%, MU −1.41%, AMD −1.34%); S&P 7,430.93 +0.71%, comp 25,187.15 +0.63%, NDX 28,003.51 +0.50%, Dow 50,539.15 +0.86% (5-sess S&P +3.26%); the 12-24 late-tick ES/NQ prints (13:14 ET) imply ~+0.85%/~+0.96% vs those closes (script prints +1.57%/+1.46% vs one-session-back 12-23 anchors, incl. basis) — below the ±1.5% regime bar; nothing repriced since, so the carry is stale, not a live gap; VIX 14.82 (−5.48% vs 12-23's 15.68)",
+      "summary": "Thu 12-24 (early close): 11 of 19 green, none beyond ±5% — ORCL +1.88% → 120.04, SNOW +1.88% → 298.45, MSFT +1.40% → 466.63, GOOGL +1.21%, ANET +1.17%, SMCI +1.02%, AAPL +0.95%, META +0.91%, NVDA +0.72% → 141.83, AMZN +0.35%, PLTR +0.16%; reds MRVL −2.41% → 160.61, ARM −1.50%, MU −1.41% → 760.19, AMD −1.34%, VRT −0.76%, TSM −0.50%, AVGO −0.32%, TSLA −0.13%. 5-session: index run S&P +3.26% / Dow +3.20% / comp +3.14% / NDX +2.18%; name outliers SMCI +8.81%, PLTR +6.86%, ANET +6.77%, MSFT +6.25% vs MU −11.59%, MRVL −9.10%, AMD −5.14% (rotation: platforms/software up, semis/memory down two sessions straight with inverted leadership). Overnight/tape: ES 7,494.25 / NQ 28,272.50 (final 12-24 prints 13:14 ET) imply ~+0.85%/~+0.96% vs Thursday's cash closes; script prints +1.57%/+1.46% vs 12-23 anchors (incl. basis); VIX 14.82 (−5.48% vs 12-23's 15.68), 10Y 5.03 (level only), DXY 106.06 (−0.29%), crude 80.93, gold 3,646.70 (levels), BTC 50,209.64 live 08:00 ET flat vs 12-24 — the only instrument requoting; all else is final 12-24 prints (no trade since). Headlines (2 feed lookups, in-window datelines): Reuters 12-24/25 — Trump says he will sign the AI-chip export-controls bill (China-access curbs), Beijing warns of countermeasures, resolving Wed's open signature watch; Reuters 12-24 — Dutch court orders Meta to halt smart-glasses sales in the Netherlands; Reuters 12-25 — South Korea: suspected AI hack exposed ~860k travellers' data via customs. Next cash session Mon 12-28: rotation follow-through, chip-bill headline sensitivity, reopen gap after holiday-thin books.",
+      "tags": ["daily", "pre-market", "markets", "tech", "ai", "friday", "holiday"]
+    },
     {
       "id": "022",
       "date": "2026-12-24",
