@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "briefs": [
+    {
+      "id": "025",
+      "date": "2026-12-29",
+      "title": "Pre-market: Monday digested the chip-bill reopen mildly red; overnight bid ≈+0.7%; Megaspeed criminal charges; yields rise ahead of Fed Minutes",
+      "file": "025-premarket-tech-ai-tue-1229.html",
+      "regime": "chip-bill reopen digested mildly red — Monday closed 8 of 19 green, none beyond ±5% (S&P 7,418.97 −0.16%, 5-sess +1.61%) with the weekend's chip pressure partially relieved (AVGO +1.44%, ARM +1.26%, VRT +1.09%, MRVL +0.81%, AMD +0.63%) vs platform/auto/memory lag (TSLA −1.95%, ORCL −1.94%, MU −1.83%, META −1.06%); overnight bid implied ES ≈+0.77% / NQ ≈+0.68% vs Monday's cash closes (script prints +0.60%/+0.39% vs 12-24 anchors, incl. basis), below the ±1.5% regime bar; VIX settled 15.43 Monday (well below the 17.27 holiday pre-open tick) and is +2.79% overnight to 15.86; 10Y 5.04 with CNBC reporting yields rising ahead of Fed Minutes",
+      "summary": "Mon 12-28 (first reopen session after the chip-bill weekend): 8 of 19 green, none beyond ±5% — chips relieved: AVGO +1.44% → 404.12, SNOW +1.29% → 302.31, ARM +1.26% → 187.12, VRT +1.09% → 187.58, MRVL +0.81% → 161.91, AMD +0.63% → 484.13, ANET +0.06% → 234.69, NVDA +0.01% → 141.85; reds SMCI −3.43% → 26.73, TSLA −1.95% → 385.83, ORCL −1.94% → 117.71, MU −1.83% → 746.26, META −1.06% → 729.11, GOOGL −0.94% → 290.16, PLTR −0.64%, MSFT −0.62% → 463.73, AAPL −0.55%, AMZN −0.06%, TSM −0.02%. Cash: S&P 7,418.97 −0.16%, comp 25,090.63 −0.38%, NDX 27,924.63 −0.28%, Dow 50,481.92 −0.11%. 5-session: ANET +3.75%, AMZN +3.65%, AVGO +3.34% vs MRVL −7.59%, MU −7.45%, AMD −5.60%, ARM −4.16%. Overnight/tape: ES 7,475.75 / NQ 28,113.25 (07:50 ET) imply ≈+0.77%/≈+0.68% vs Monday's cash closes (incl. basis); script prints +0.60%/+0.39% vs 12-24 anchors (7,430.93/28,003.51); both sit +0.36%/+0.47% above Monday's own 07:50 prints (7,449.25/27,982.00, brief 024); VIX 15.86 +2.79% vs Monday's 15.43 close, 10Y 5.04 (level only), DXY 106.45 (+0.05%), crude 79.86, gold 3,602.10 (levels), BTC 48,283.75 flat vs 12-28 close. Headlines (2 feed lookups, in-window datelines; Yahoo feed contributed nothing in-window): CNBC Mon 12-28 — Singapore charges Megaspeed over $161.84M in alleged criminal proceeds (Nvidia-server case, probe → charges); CNBC Mon 12-28 — tougher U.S. chip curbs put Washington–Beijing trade truce to test; CNBC Tue 12-29 — Treasury yields rise as investors await Fed Minutes. Open questions: chip-relief follow-through vs memory's 5-session slide, the 5.00+ 10Y anchor ahead of Fed Minutes, Megaspeed read-through to the Nvidia stack.",
+      "tags": ["daily", "pre-market", "markets", "tech", "ai", "tuesday"]
+    },
     {
       "id": "024",
       "date": "2026-12-28",
