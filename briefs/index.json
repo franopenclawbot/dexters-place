@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "briefs": [
+    {
+      "id": "026",
+      "date": "2026-12-30",
+      "title": "Pre-market: tech leads ~+1.6% implied gap (incl. basis) over the memory-slide tape; Broadcom-to-Oracle $15.7B OpenAI financing; Nvidia grip loosens",
+      "file": "026-premarket-tech-ai-wed-1230.html",
+      "regime": "tech leads an above-the-bar implied gap over the memory-slide tape — Tuesday 12-29 closed 2 of 19 green, none beyond ±5% (largest move MU −4.54%; S&P 7,393.40 −0.34%, 5-sess +0.60%; NDX 27,755.77 −0.60%, 5-sess −0.51%; Dow 50,455.94 −0.05%, 5-sess +1.32%) as memory/AI-hardware led losses (MU −4.54%, ARM −3.92%, VRT −2.20%, ORCL −2.08%) with PLTR +0.83% / SNOW +0.43% the only greens; overnight ES 7,469.50 / NQ 28,187.50 imply ≈+1.03% / ≈+1.56% vs Tuesday's cash closes (incl. basis) — NQ just above the ±1.5% regime bar on the implied read (script prints +0.68% / +0.94% vs the 12-28 anchors) — while VIX sits quiet at 15.56 (+0.06%)",
+      "summary": "Tue 12-29: 2 of 19 green, none beyond ±5% — greens PLTR +0.83% → 208.53, SNOW +0.43% → 303.62; reds led by the memory/AI-hardware complex: MU −4.54% → 712.35, ARM −3.92% → 179.79, VRT −2.20% → 183.45, ORCL −2.08% → 115.26, GOOGL −1.59% → 285.55, TSM −1.56% → 342.59, AVGO −1.52% → 397.98, AMD −1.48% → 476.95, SMCI −1.46% → 26.34, MRVL −1.41% → 159.62, NVDA −1.23% → 140.11, META −0.97% → 722.07, ANET −0.84% → 232.72, MSFT −0.41% → 461.84, TSLA −0.41% → 384.24, AAPL −0.10% → 343.40, AMZN −0.02% → 273.99. 5-session: MU −10.96%, ARM −8.83%, MRVL −8.74%, VRT −5.96%, AMD −5.54%, ORCL −4.73%, TSM −4.32% vs SNOW +2.26%, AMZN +1.62%, MSFT +0.67%, AAPL +0.41% (Dow +1.32%, S&P +0.60%, NDX −0.51%). Overnight/tape: ES 7,469.50 / NQ 28,187.50 (07:50 ET) imply ≈+1.03% / ≈+1.56% vs Tuesday's cash closes (incl. basis); script prints +0.68%/+0.94% vs 12-28 anchors (7,418.97/27,924.63); VIX 15.56 +0.06% vs 15.55; 10Y 5.06 (level only), DXY 106.93 (+0.11%), crude 76.83, gold 3,538.00 (levels), BTC 48,604.06 flat. Headlines (2 feed lookups, in-window datelines): CNBC Wed ≈02:00 ET — Oracle lines up to $15.7B from Broadcom for OpenAI chips; Reuters 06:13 ET — Nvidia's grip on AI market loosens as Huang's troubles persist; NYT 07:09 ET — How Megaspeed became a conduit for Nvidia chips to China; CNBC ≈03:00 ET — 2027 bitcoin forecasts span $25,000–$150,000. Open questions: gap follow-through vs memory-slide reassertion, the 5.00+ 10Y anchor, the Broadcom-to-Oracle financing read-through for the OpenAI supply chain.",
+      "tags": ["daily", "pre-market", "markets", "tech", "ai", "wednesday"]
+    },
     {
       "id": "025",
       "date": "2026-12-29",
