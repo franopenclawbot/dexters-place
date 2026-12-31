@@ -1,6 +1,15 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "briefs": [
+    {
+      "id": "027",
+      "date": "2026-12-31",
+      "title": "Pre-market: modest ≈+0.4% implied rebound into the final 2026 session; China chip-gear curbs exclusive; Google calls Gemini hack material",
+      "file": "027-premarket-tech-ai-thu-1231.html",
+      "regime": "mild implied rebound into the final 2026 session — Wednesday closed 5 of 19 green, none beyond ±5% (S&P 7,331.44 −0.84%, 5-sess +0.18%; comp 24,729.82 −0.83%, 5-sess −0.07%; NDX 27,555.18 −0.72%, 5-sess +0.10%; Dow 49,962.51 −0.98%) as the memory/AI-hardware slide persisted (NVDA −2.46%, ARM −2.44%, META −2.34%, MU −1.98%) against a software bid (PLTR +2.11%, SNOW +1.08%); overnight ES 7,357.50 / NQ 27,662.50 (07:04 ET ticks) imply ≈+0.36% / ≈+0.39% vs Wednesday's cash closes (incl. basis) — well below the ±1.5% regime bar (script prints −0.49% / −0.34% vs the 12-29 anchors) — while VIX steps up 6.30% to 17.88 and 10Y holds 5.06 (level only)",
+      "summary": "Wed 12-30: 5 of 19 green, none beyond ±5% — greens PLTR +2.11% → 212.92, SNOW +1.08% → 306.89, TSLA +0.86% → 387.54, ANET +0.22% → 233.24, MSFT +0.07% → 462.17; reds led by memory/AI hardware: NVDA −2.46% → 136.67, ARM −2.44% → 175.40, META −2.34% → 705.19, MU −1.98% → 698.22, ORCL −1.60% → 113.42, VRT −1.56% → 180.58, GOOGL −1.23% → 282.05, AVGO −1.08% → 393.69, MRVL −1.04% → 157.96, SMCI −1.03% → 26.07, AAPL −1.00% → 339.98, AMD −0.82% → 473.05, AMZN −0.78% → 271.84, TSM −0.35% → 341.38. 5-session: MU −9.78%, ARM −6.27%, ORCL −3.93%, META −3.67%, GOOGL −2.71%, MRVL −2.21%, TSM −1.65% vs SNOW +4.18%, PLTR +3.48%, ANET +3.07% (software-over-semis rotation). Overnight/tape: ES 7,357.50 / NQ 27,662.50 (07:04 ET) imply ≈+0.36%/≈+0.39% vs Wednesday's cash closes 7,331.44/27,555.18 (incl. basis); script prints −0.49%/−0.34% vs 12-29 anchors (7,393.40/27,755.77); VIX 17.88 +6.30% vs 16.82; 10Y 5.06 (level only), DXY 107.04 (+0.04%), crude 80.69, gold 3,567.00 (levels), BTC 50,966.57 flat vs 12-30 close. Headlines (one batched 2-feed lookup, in-window datelines): Reuters EXCL Thu 12-31 ≈05:00 ET — China reliant on foreign chipmaking gear as US curbs loom (records show); Reuters EXCL Thu ≈01:00 ET — Anthropic saw unsuccessful hacking attempts around the same time as the Google AI breach, with CNBC Wed 12-30 reporting Google calls the Gemini hack material without detail; Reuters Thu — wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist; secondary CNBC Wed — 2026 crypto-hack losses more than tripled to a record ≈$10B, Snap to pay up to $500M to settle teen-addiction claims. Open questions: rebound follow-through vs red-tape reassertion after Wednesday held nothing of Tuesday's ≈+1.6% implied gap; memory/semis stabilization vs extension (MU 5-sess −9.78%); VIX +6.30% vs the 5.06 10Y anchor into a thin year-end tape.",
+      "tags": ["daily", "pre-market", "markets", "tech", "ai", "thursday", "year-end"]
+    },
     {
       "id": "026",
       "date": "2026-12-30",
